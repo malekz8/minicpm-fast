@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+*.safetensors
+*.gguf
+*.bin
+*.npz
+.venv/
+venv/
+*.log
